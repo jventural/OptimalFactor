@@ -1,6 +1,26 @@
 # Changelog
 
+## OptimalFactor 1.8.1
+
+### Bug fixes
+
+- [`efa_boosting()`](https://jventural.github.io/OptimalFactor/reference/efa_boosting.md),
+  [`efa_optimizer()`](https://jventural.github.io/OptimalFactor/reference/efa_optimizer.md)
+  and the routines that call them always told lavaan that the items were
+  ordinal, so `model_config = list(estimator = "MLR")` or `"ML"` stopped
+  with an error. Items are now treated as continuous with the maximum
+  likelihood estimators and with GLS. Results with WLSMV do not change.
+- With an estimator that has no scaled fit indices, such as ML, the
+  standard indices are reported in the `.scaled` columns instead of
+  `NA`.
+- [`efa_optimizer()`](https://jventural.github.io/OptimalFactor/reference/efa_optimizer.md)
+  stopped when `thresholds` or `model_config` did not include every
+  element. Missing elements now take their default values, as in
+  [`efa_boosting()`](https://jventural.github.io/OptimalFactor/reference/efa_boosting.md).
+
 ## OptimalFactor 1.8.0
+
+CRAN release: 2026-11-23
 
 ### Breaking changes
 

@@ -175,9 +175,9 @@ st <- item_stability(Data_Expectativas, "EAF", n_factors = 2, R = 3,
 #> Fitting 3 resamples sequentially...
 #> 
   [                          ]   0% (0/3)  elapsed 0s  left ~?     
-  [=========                 ]  33% (1/3)  elapsed 8s  left ~16s     
-  [=================         ]  67% (2/3)  elapsed 10s  left ~5s     
-  [==========================] 100% (3/3)  elapsed 3m05s  left ~0s     
+  [=========                 ]  33% (1/3)  elapsed 12s  left ~23s     
+  [=================         ]  67% (2/3)  elapsed 15s  left ~7s     
+  [==========================] 100% (3/3)  elapsed 5m31s  left ~0s     
 #>   3 of 3 resamples converged.
 #>   1 hit the 15 s cap and report the model reached so far.
 st                      # printed summary

@@ -7,7 +7,7 @@
 
     <a class="navbar-brand me-2" href="../index.html">OptimalFactor</a>
 
-    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">1.8.0</small>
+    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">1.8.1</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -38,7 +38,18 @@
     </div>
 
     <div class="section level2">
-<h2 class="pkg-version" data-toc-text="1.8.0" id="optimalfactor-180">OptimalFactor 1.8.0<a class="anchor" aria-label="anchor" href="#optimalfactor-180"></a></h2>
+<h2 class="pkg-version" data-toc-text="1.8.1" id="optimalfactor-181">OptimalFactor 1.8.1<a class="anchor" aria-label="anchor" href="#optimalfactor-181"></a></h2>
+<div class="section level3">
+<h3 id="bug-fixes-1-8-1">Bug fixes<a class="anchor" aria-label="anchor" href="#bug-fixes-1-8-1"></a></h3>
+<ul><li>
+<code><a href="../reference/efa_boosting.html">efa_boosting()</a></code>, <code><a href="../reference/efa_optimizer.html">efa_optimizer()</a></code> and the routines that call them always told lavaan that the items were ordinal, so <code>model_config = list(estimator = "MLR")</code> or <code>"ML"</code> stopped with an error. Items are now treated as continuous with the maximum likelihood estimators and with GLS. Results with WLSMV do not change.</li>
+<li>With an estimator that has no scaled fit indices, such as ML, the standard indices are reported in the <code>.scaled</code> columns instead of <code>NA</code>.</li>
+<li>
+<code><a href="../reference/efa_optimizer.html">efa_optimizer()</a></code> stopped when <code>thresholds</code> or <code>model_config</code> did not include every element. Missing elements now take their default values, as in <code><a href="../reference/efa_boosting.html">efa_boosting()</a></code>.</li>
+</ul></div>
+</div>
+    <div class="section level2">
+<h2 class="pkg-version" data-toc-text="1.8.0" id="optimalfactor-180">OptimalFactor 1.8.0<a class="anchor" aria-label="anchor" href="#optimalfactor-180"></a></h2><p class="text-muted">CRAN release: 2026-11-23</p>
 <div class="section level3">
 <h3 id="breaking-changes-1-8-0">Breaking changes<a class="anchor" aria-label="anchor" href="#breaking-changes-1-8-0"></a></h3>
 <ul><li>

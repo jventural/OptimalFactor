@@ -122,7 +122,10 @@ efa_boosting(
 
   EFA estimation configuration:
 
-  - `estimator = "WLSMV"`
+  - `estimator = "WLSMV"`: items are treated as ordinal. With `"MLR"`,
+    `"ML"` and the other maximum likelihood estimators they are treated
+    as continuous; `"ML"` has no scaled fit indices, so the standard
+    ones are reported in their place.
 
   - `rotation = "oblimin"`
 
@@ -405,17 +408,16 @@ res <- efa_boosting(
 #> Boosting iter 1: 15 items activos, 0 eliminados hasta ahora
 #> Warning: lavaan->lav_model_vcov():  
 #>    The variance-covariance matrix of the estimated parameters (vcov) does not 
-#>    appear to be positive definite! The smallest eigenvalue (= -1.390809e-17) 
+#>    appear to be positive definite! The smallest eigenvalue (= -4.277727e-17) 
 #>    is smaller than zero. This may be a symptom that the model is not 
 #>    identified.
 #> Warning: lavaan->lav_model_vcov():  
 #>    The variance-covariance matrix of the estimated parameters (vcov) does not 
-#>    appear to be positive definite! The smallest eigenvalue (= -6.670357e-20) 
-#>    is smaller than zero. This may be a symptom that the model is not 
-#>    identified.
+#>    appear to be positive definite! The smallest eigenvalue (= 7.367124e-18) 
+#>    is close to zero. This may be a symptom that the model is not identified.
 #> Warning: lavaan->lav_model_vcov():  
 #>    The variance-covariance matrix of the estimated parameters (vcov) does not 
-#>    appear to be positive definite! The smallest eigenvalue (= 4.553470e-17) 
+#>    appear to be positive definite! The smallest eigenvalue (= 1.261234e-17) 
 #>    is close to zero. This may be a symptom that the model is not identified.
 #> 
 #> ──────────────────────────────────────────────────────────────────────
@@ -444,16 +446,16 @@ res <- efa_boosting(
 #> Boosting iter 2: 14 items activos, 1 eliminados hasta ahora
 #> Warning: lavaan->lav_model_vcov():  
 #>    The variance-covariance matrix of the estimated parameters (vcov) does not 
-#>    appear to be positive definite! The smallest eigenvalue (= -1.862004e-17) 
+#>    appear to be positive definite! The smallest eigenvalue (= -3.537448e-17) 
 #>    is smaller than zero. This may be a symptom that the model is not 
 #>    identified.
 #> Warning: lavaan->lav_model_vcov():  
 #>    The variance-covariance matrix of the estimated parameters (vcov) does not 
-#>    appear to be positive definite! The smallest eigenvalue (= 2.114322e-17) 
+#>    appear to be positive definite! The smallest eigenvalue (= 1.213704e-17) 
 #>    is close to zero. This may be a symptom that the model is not identified.
 #> Warning: lavaan->lav_model_vcov():  
 #>    The variance-covariance matrix of the estimated parameters (vcov) does not 
-#>    appear to be positive definite! The smallest eigenvalue (= 7.170876e-17) 
+#>    appear to be positive definite! The smallest eigenvalue (= 4.626937e-17) 
 #>    is close to zero. This may be a symptom that the model is not identified.
 #> 
 #> ──────────────────────────────────────────────────────────────────────
@@ -483,16 +485,16 @@ res <- efa_boosting(
 #> Boosting iter 3: 13 items activos, 2 eliminados hasta ahora
 #> Warning: lavaan->lav_model_vcov():  
 #>    The variance-covariance matrix of the estimated parameters (vcov) does not 
-#>    appear to be positive definite! The smallest eigenvalue (= -3.827353e-17) 
+#>    appear to be positive definite! The smallest eigenvalue (= -3.357369e-17) 
 #>    is smaller than zero. This may be a symptom that the model is not 
 #>    identified.
 #> Warning: lavaan->lav_model_vcov():  
 #>    The variance-covariance matrix of the estimated parameters (vcov) does not 
-#>    appear to be positive definite! The smallest eigenvalue (= 2.628885e-17) 
+#>    appear to be positive definite! The smallest eigenvalue (= 2.020640e-17) 
 #>    is close to zero. This may be a symptom that the model is not identified.
 #> Warning: lavaan->lav_model_vcov():  
 #>    The variance-covariance matrix of the estimated parameters (vcov) does not 
-#>    appear to be positive definite! The smallest eigenvalue (= 1.242463e-16) 
+#>    appear to be positive definite! The smallest eigenvalue (= 7.711859e-17) 
 #>    is close to zero. This may be a symptom that the model is not identified.
 #> 
 #> ──────────────────────────────────────────────────────────────────────

@@ -7,7 +7,7 @@
 
     <a class="navbar-brand me-2" href="../index.html">OptimalFactor</a>
 
-    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">1.8.0</small>
+    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">1.8.1</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -122,7 +122,7 @@
 
 <dt id="arg-model-config">model_config<a class="anchor" aria-label="anchor" href="#arg-model-config"></a></dt>
 <dd><p>List of EFA fitting options:</p><dl><dt>estimator</dt>
-<dd><p>Estimator (e.g., <code>"WLSMV"</code>).</p></dd>
+<dd><p>Estimator. With <code>"WLSMV"</code> (default) items are treated as ordinal; with <code>"MLR"</code>, <code>"ML"</code> and the other maximum likelihood estimators, as continuous. <code>"ML"</code> has no scaled fit indices, so the standard ones are reported in their place.</p></dd>
 
   <dt>rotation</dt>
 <dd><p>Rotation method (e.g., <code>"oblimin"</code>).</p></dd>
@@ -265,43 +265,42 @@ If LLM is used, <span class="pkg">httr</span> and <span class="pkg">jsonlite</sp
 <span class="r-in"><span><span class="op">)</span></span></span>
 <span class="r-wrn co"><span class="r-pr">#&gt;</span> <span class="warning">Warning: </span>lavaan-&gt;lav_model_vcov():  </span>
 <span class="r-wrn co"><span class="r-pr">#&gt;</span>    The variance-covariance matrix of the estimated parameters (vcov) does not </span>
-<span class="r-wrn co"><span class="r-pr">#&gt;</span>    appear to be positive definite! The smallest eigenvalue (= -1.390809e-17) </span>
+<span class="r-wrn co"><span class="r-pr">#&gt;</span>    appear to be positive definite! The smallest eigenvalue (= -4.277727e-17) </span>
 <span class="r-wrn co"><span class="r-pr">#&gt;</span>    is smaller than zero. This may be a symptom that the model is not </span>
 <span class="r-wrn co"><span class="r-pr">#&gt;</span>    identified.</span>
 <span class="r-wrn co"><span class="r-pr">#&gt;</span> <span class="warning">Warning: </span>lavaan-&gt;lav_model_vcov():  </span>
 <span class="r-wrn co"><span class="r-pr">#&gt;</span>    The variance-covariance matrix of the estimated parameters (vcov) does not </span>
-<span class="r-wrn co"><span class="r-pr">#&gt;</span>    appear to be positive definite! The smallest eigenvalue (= -6.670357e-20) </span>
+<span class="r-wrn co"><span class="r-pr">#&gt;</span>    appear to be positive definite! The smallest eigenvalue (= 7.367124e-18) </span>
+<span class="r-wrn co"><span class="r-pr">#&gt;</span>    is close to zero. This may be a symptom that the model is not identified.</span>
+<span class="r-wrn co"><span class="r-pr">#&gt;</span> <span class="warning">Warning: </span>lavaan-&gt;lav_model_vcov():  </span>
+<span class="r-wrn co"><span class="r-pr">#&gt;</span>    The variance-covariance matrix of the estimated parameters (vcov) does not </span>
+<span class="r-wrn co"><span class="r-pr">#&gt;</span>    appear to be positive definite! The smallest eigenvalue (= 1.261234e-17) </span>
+<span class="r-wrn co"><span class="r-pr">#&gt;</span>    is close to zero. This may be a symptom that the model is not identified.</span>
+<span class="r-wrn co"><span class="r-pr">#&gt;</span> <span class="warning">Warning: </span>lavaan-&gt;lav_model_vcov():  </span>
+<span class="r-wrn co"><span class="r-pr">#&gt;</span>    The variance-covariance matrix of the estimated parameters (vcov) does not </span>
+<span class="r-wrn co"><span class="r-pr">#&gt;</span>    appear to be positive definite! The smallest eigenvalue (= -3.537448e-17) </span>
 <span class="r-wrn co"><span class="r-pr">#&gt;</span>    is smaller than zero. This may be a symptom that the model is not </span>
 <span class="r-wrn co"><span class="r-pr">#&gt;</span>    identified.</span>
 <span class="r-wrn co"><span class="r-pr">#&gt;</span> <span class="warning">Warning: </span>lavaan-&gt;lav_model_vcov():  </span>
 <span class="r-wrn co"><span class="r-pr">#&gt;</span>    The variance-covariance matrix of the estimated parameters (vcov) does not </span>
-<span class="r-wrn co"><span class="r-pr">#&gt;</span>    appear to be positive definite! The smallest eigenvalue (= 4.553470e-17) </span>
+<span class="r-wrn co"><span class="r-pr">#&gt;</span>    appear to be positive definite! The smallest eigenvalue (= 1.213704e-17) </span>
 <span class="r-wrn co"><span class="r-pr">#&gt;</span>    is close to zero. This may be a symptom that the model is not identified.</span>
 <span class="r-wrn co"><span class="r-pr">#&gt;</span> <span class="warning">Warning: </span>lavaan-&gt;lav_model_vcov():  </span>
 <span class="r-wrn co"><span class="r-pr">#&gt;</span>    The variance-covariance matrix of the estimated parameters (vcov) does not </span>
-<span class="r-wrn co"><span class="r-pr">#&gt;</span>    appear to be positive definite! The smallest eigenvalue (= -1.862004e-17) </span>
+<span class="r-wrn co"><span class="r-pr">#&gt;</span>    appear to be positive definite! The smallest eigenvalue (= 4.626937e-17) </span>
+<span class="r-wrn co"><span class="r-pr">#&gt;</span>    is close to zero. This may be a symptom that the model is not identified.</span>
+<span class="r-wrn co"><span class="r-pr">#&gt;</span> <span class="warning">Warning: </span>lavaan-&gt;lav_model_vcov():  </span>
+<span class="r-wrn co"><span class="r-pr">#&gt;</span>    The variance-covariance matrix of the estimated parameters (vcov) does not </span>
+<span class="r-wrn co"><span class="r-pr">#&gt;</span>    appear to be positive definite! The smallest eigenvalue (= -3.357369e-17) </span>
 <span class="r-wrn co"><span class="r-pr">#&gt;</span>    is smaller than zero. This may be a symptom that the model is not </span>
 <span class="r-wrn co"><span class="r-pr">#&gt;</span>    identified.</span>
 <span class="r-wrn co"><span class="r-pr">#&gt;</span> <span class="warning">Warning: </span>lavaan-&gt;lav_model_vcov():  </span>
 <span class="r-wrn co"><span class="r-pr">#&gt;</span>    The variance-covariance matrix of the estimated parameters (vcov) does not </span>
-<span class="r-wrn co"><span class="r-pr">#&gt;</span>    appear to be positive definite! The smallest eigenvalue (= 2.114322e-17) </span>
+<span class="r-wrn co"><span class="r-pr">#&gt;</span>    appear to be positive definite! The smallest eigenvalue (= 2.020640e-17) </span>
 <span class="r-wrn co"><span class="r-pr">#&gt;</span>    is close to zero. This may be a symptom that the model is not identified.</span>
 <span class="r-wrn co"><span class="r-pr">#&gt;</span> <span class="warning">Warning: </span>lavaan-&gt;lav_model_vcov():  </span>
 <span class="r-wrn co"><span class="r-pr">#&gt;</span>    The variance-covariance matrix of the estimated parameters (vcov) does not </span>
-<span class="r-wrn co"><span class="r-pr">#&gt;</span>    appear to be positive definite! The smallest eigenvalue (= 7.170876e-17) </span>
-<span class="r-wrn co"><span class="r-pr">#&gt;</span>    is close to zero. This may be a symptom that the model is not identified.</span>
-<span class="r-wrn co"><span class="r-pr">#&gt;</span> <span class="warning">Warning: </span>lavaan-&gt;lav_model_vcov():  </span>
-<span class="r-wrn co"><span class="r-pr">#&gt;</span>    The variance-covariance matrix of the estimated parameters (vcov) does not </span>
-<span class="r-wrn co"><span class="r-pr">#&gt;</span>    appear to be positive definite! The smallest eigenvalue (= -3.827353e-17) </span>
-<span class="r-wrn co"><span class="r-pr">#&gt;</span>    is smaller than zero. This may be a symptom that the model is not </span>
-<span class="r-wrn co"><span class="r-pr">#&gt;</span>    identified.</span>
-<span class="r-wrn co"><span class="r-pr">#&gt;</span> <span class="warning">Warning: </span>lavaan-&gt;lav_model_vcov():  </span>
-<span class="r-wrn co"><span class="r-pr">#&gt;</span>    The variance-covariance matrix of the estimated parameters (vcov) does not </span>
-<span class="r-wrn co"><span class="r-pr">#&gt;</span>    appear to be positive definite! The smallest eigenvalue (= 2.628885e-17) </span>
-<span class="r-wrn co"><span class="r-pr">#&gt;</span>    is close to zero. This may be a symptom that the model is not identified.</span>
-<span class="r-wrn co"><span class="r-pr">#&gt;</span> <span class="warning">Warning: </span>lavaan-&gt;lav_model_vcov():  </span>
-<span class="r-wrn co"><span class="r-pr">#&gt;</span>    The variance-covariance matrix of the estimated parameters (vcov) does not </span>
-<span class="r-wrn co"><span class="r-pr">#&gt;</span>    appear to be positive definite! The smallest eigenvalue (= 1.242463e-16) </span>
+<span class="r-wrn co"><span class="r-pr">#&gt;</span>    appear to be positive definite! The smallest eigenvalue (= 7.711859e-17) </span>
 <span class="r-wrn co"><span class="r-pr">#&gt;</span>    is close to zero. This may be a symptom that the model is not identified.</span>
 <span class="r-in"><span><span class="va">res</span><span class="op">$</span><span class="va">final_structure</span></span></span>
 <span class="r-out co"><span class="r-pr">#&gt;</span>     Items         f1         f2        f3</span>

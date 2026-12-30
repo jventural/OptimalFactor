@@ -201,13 +201,13 @@ if (requireNamespace("semTools", quietly = TRUE)) {
 #> == Phase 1: ladder of structures ==
 #>           model converged n_factors n_items   cfi   tli rmsea  srmr    phi
 #>     theoretical      TRUE         3      15 0.687 0.623 0.083 0.098 -1.620
-#>        bifactor      TRUE         3      15 0.721 0.609 0.085 0.092     NA
+#>        bifactor      TRUE         3      15 0.721 0.610 0.085 0.092     NA
 #>  2F: F1 | F2_F3      TRUE         2      15 0.686 0.629 0.083 0.101  1.189
 #>  2F: F2 | F1_F3      TRUE         2      15 0.643 0.578 0.088 0.100  1.200
 #>  2F: F1_F2 | F3      TRUE         2      15 0.688 0.631 0.082 0.099 -1.502
 #>  phi_hi phi_over omega_min min_loading admissible meets
 #>  -0.523        3     0.002       0.103      FALSE FALSE
-#>      NA       NA     0.323       0.013       TRUE FALSE
+#>      NA       NA     0.323       0.004       TRUE FALSE
 #>   1.387        1     0.174       0.119      FALSE FALSE
 #>   1.645        1     0.171       0.108      FALSE FALSE
 #>  -0.701        1     0.003       0.104      FALSE FALSE
@@ -223,13 +223,13 @@ if (requireNamespace("semTools", quietly = TRUE)) {
 #> == Result: theoretical (no model qualifies and none is admissible: do not interpret this solution) ==
 #>            model converged n_factors n_items   cfi   tli rmsea  srmr    phi
 #> 1    theoretical      TRUE         3      15 0.687 0.623 0.083 0.098 -1.620
-#> 2       bifactor      TRUE         3      15 0.721 0.609 0.085 0.092     NA
+#> 2       bifactor      TRUE         3      15 0.721 0.610 0.085 0.092     NA
 #> 3 2F: F1 | F2_F3      TRUE         2      15 0.686 0.629 0.083 0.101  1.189
 #> 5 2F: F2 | F1_F3      TRUE         2      15 0.643 0.578 0.088 0.100  1.200
 #> 4 2F: F1_F2 | F3      TRUE         2      15 0.688 0.631 0.082 0.099 -1.502
 #>   phi_hi phi_over omega_min min_loading admissible meets
 #> 1 -0.523        3     0.002       0.103      FALSE FALSE
-#> 2     NA       NA     0.323       0.013       TRUE FALSE
+#> 2     NA       NA     0.323       0.004       TRUE FALSE
 #> 3  1.387        1     0.174       0.119      FALSE FALSE
 #> 5  1.645        1     0.171       0.108      FALSE FALSE
 #> 4 -0.701        1     0.003       0.104      FALSE FALSE

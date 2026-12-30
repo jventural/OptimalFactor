@@ -181,11 +181,11 @@ st <- cfa_item_stability(Data_Expectativas, model, R = 5, seed = 1)
 #> Fitting 5 subsamples sequentially...
 #> 
   [                          ]   0% (0/5)  elapsed 0s  left ~?     
-  [=====                     ]  20% (1/5)  elapsed 4s  left ~16s     
-  [==========                ]  40% (2/5)  elapsed 8s  left ~11s     
-  [================          ]  60% (3/5)  elapsed 11s  left ~7s     
-  [=====================     ]  80% (4/5)  elapsed 15s  left ~4s     
-  [==========================] 100% (5/5)  elapsed 18s  left ~0s     
+  [=====                     ]  20% (1/5)  elapsed 6s  left ~24s     
+  [==========                ]  40% (2/5)  elapsed 12s  left ~17s     
+  [================          ]  60% (3/5)  elapsed 17s  left ~12s     
+  [=====================     ]  80% (4/5)  elapsed 23s  left ~6s     
+  [==========================] 100% (5/5)  elapsed 29s  left ~0s     
 st
 #> 
 #> CFA item-assignment stability
