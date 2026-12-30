@@ -61,7 +61,7 @@ efa_optimizer(
 }}
 \item{model_config}{List of EFA fitting options:
 \describe{
-  \item{estimator}{Estimator (e.g., \code{"WLSMV"}).}
+  \item{estimator}{Estimator. With \code{"WLSMV"} (default) items are treated as ordinal; with \code{"MLR"}, \code{"ML"} and the other maximum likelihood estimators, as continuous. \code{"ML"} has no scaled fit indices, so the standard ones are reported in their place.}
   \item{rotation}{Rotation method (e.g., \code{"oblimin"}).}
 }}
 \item{use_ai_analysis}{Logical; if \code{TRUE}, requests LLM justifications without affecting the optimization path.}

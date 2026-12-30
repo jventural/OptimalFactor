@@ -109,7 +109,10 @@ Rules governing structural decisions:
 \item{model_config}{
 EFA estimation configuration:
 \itemize{
-  \item \code{estimator = "WLSMV"}
+  \item \code{estimator = "WLSMV"}: items are treated as ordinal. With
+  \code{"MLR"}, \code{"ML"} and the other maximum likelihood estimators they are
+  treated as continuous; \code{"ML"} has no scaled fit indices, so the standard
+  ones are reported in their place.
   \item \code{rotation  = "oblimin"}
 }
 }

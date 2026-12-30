@@ -1,3 +1,17 @@
+# OptimalFactor 1.8.1
+
+## Bug fixes
+
+* `efa_boosting()`, `efa_optimizer()` and the routines that call them always told
+  lavaan that the items were ordinal, so `model_config = list(estimator = "MLR")`
+  or `"ML"` stopped with an error. Items are now treated as continuous with the
+  maximum likelihood estimators and with GLS. Results with WLSMV do not change.
+* With an estimator that has no scaled fit indices, such as ML, the standard
+  indices are reported in the `.scaled` columns instead of `NA`.
+* `efa_optimizer()` stopped when `thresholds` or `model_config` did not include
+  every element. Missing elements now take their default values, as in
+  `efa_boosting()`.
+
 # OptimalFactor 1.8.0
 
 ## Breaking changes

@@ -1,31 +1,21 @@
 ## Submission summary
 
-Update of OptimalFactor from 1.5.0 to 1.8.0. The main reasons are:
+Bug-fix update of OptimalFactor from 1.8.0 to 1.8.1:
 
-* The default model of the optional AI analysis was shut down by its provider on
-  2026-10-23, so that feature no longer worked with the default settings.
-* Two exported functions, optimal_cfa_with_ai() and optimal_efa_with_ai(), and
-  the print_cfa_results() function that only served the former, are removed. The
-  package has no reverse dependencies.
-* Several bug fixes (see NEWS.md), among them items that stayed in the final model
-  after being removed.
+* efa_boosting() and efa_optimizer() stopped with an error under the maximum
+  likelihood estimators, because the items were always declared as ordinal.
+* efa_optimizer() stopped when 'thresholds' or 'model_config' was incomplete.
 
-It also adds cfa_item_stability() and a decision table for cross-loadings
-(1.6.0 and 1.7.0, released on GitHub only).
+No function was added or removed.
 
 ## Test environments
 
-* Local: Windows 11 Pro (x86_64), R 4.4.1
-  (R CMD check --as-cran --run-donttest)
+* Local: Windows 11 Pro (x86_64), R 4.6.2
+  (R CMD check --as-cran, including \donttest examples)
 
 ## R CMD check results
 
-0 errors | 0 warnings | 2 notes
-
-* NOTE: "checking for future file timestamps ... unable to verify current
-  time". It comes from the local machine's time check, not from the package.
-* NOTE: examples with elapsed time > 5s. They are wrapped in \donttest{} because
-  they fit many WLSMV models on resampled or simulated data.
+0 errors | 0 warnings | 0 notes
 
 ## Notes for the reviewer
 

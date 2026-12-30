@@ -9,8 +9,9 @@
 # the dependencies OptimalFactor already declares.
 #
 # The lavaan call is deliberately identical to the original one (same
-# estimator, rotation, mimic = "Mplus" and ordered = TRUE defaults), so results
-# obtained with previous versions are reproduced exactly.
+# estimator, rotation and mimic = "Mplus"), so results obtained with previous
+# versions are reproduced exactly. The items are ordinal unless the estimator is
+# one that lavaan only offers for continuous data (see .of_is_ordinal).
 # ─────────────────────────────────────────────────────────────────────────────
 
 # Build lavaan EFA syntax for the 1..n_factors solutions.
@@ -27,9 +28,17 @@
   })
 }
 
+# Internal helper: whether the items are treated as ordinal under an estimator.
+# The maximum likelihood family (and GLS) works on continuous data in lavaan,
+# which stops when it is combined with ordered items.
+.of_is_ordinal <- function(estimator) {
+  !toupper(estimator) %in% c("ML", "MLR", "MLM", "MLMV", "MLMVS", "MLF", "GLS")
+}
+
 # Fit every candidate solution with lavaan.
 .of_specification_models <- function(modelos, data, estimator, rotation = "oblimin",
-                                     ordered = TRUE, verbose = FALSE) {
+                                     ordered = .of_is_ordinal(estimator),
+                                     verbose = FALSE) {
   if (!requireNamespace("lavaan", quietly = TRUE))
     stop("Package 'lavaan' is required but not installed.")
   out <- vector("list", length(modelos))
@@ -46,17 +55,25 @@
   out
 }
 
-# Fit measures for every solution, one row per number of factors.
+# Fit measures for every solution, one row per number of factors. Estimators
+# without a robust correction (ML, GLS) have no scaled indices; the standard ones
+# are reported in those columns, so every routine reads the fit from one place.
 .of_extract_fit_measures <- function(Specifications) {
   keep <- c("chisq.scaled", "df.scaled", "srmr", "wrmr",
             "cfi.scaled", "tli.scaled", "rmsea.scaled")
   rows <- lapply(Specifications, function(fit) {
-    fm <- tryCatch(lavaan::fitMeasures(fit, keep), error = function(e) NULL)
+    fm <- tryCatch(lavaan::fitMeasures(fit), error = function(e) NULL)
     if (is.null(fm)) return(stats::setNames(rep(NA_real_, length(keep)), keep))
     # Some estimators do not return every scaled index; keep the layout stable.
     out <- stats::setNames(rep(NA_real_, length(keep)), keep)
     nm  <- intersect(names(fm), keep)
     out[nm] <- as.numeric(fm[nm])
+    if (!"chisq.scaled" %in% names(fm)) {
+      sc  <- grep("\\.scaled$", keep, value = TRUE)
+      std <- sub("\\.scaled$", "", sc)
+      ok  <- std %in% names(fm)
+      out[sc[ok]] <- as.numeric(fm[std[ok]])
+    }
     out
   })
   mat <- do.call(rbind, lapply(rows, function(x) as.data.frame(as.list(x),

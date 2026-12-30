@@ -61,6 +61,11 @@ efa_optimizer <- function(data,
   }
 
 
+  # Fill in whatever the caller left out
+  thresholds <- modifyList(list(rmsea = 0.08, loading = 0.30, min_items_per_factor = 3,
+                                heywood_tol = 1e-6, near_heywood = 0.015), thresholds)
+  model_config <- modifyList(list(estimator = "WLSMV", rotation = "oblimin"), model_config)
+
   # Items identification
   if (is.null(item_range)) {
     items <- grep(paste0("^", name_items, "\\d+$"), names(data), value = TRUE)
