@@ -62,17 +62,17 @@
   keep <- c("chisq.scaled", "df.scaled", "srmr", "wrmr",
             "cfi.scaled", "tli.scaled", "rmsea.scaled")
   rows <- lapply(Specifications, function(fit) {
-    fm <- tryCatch(lavaan::fitMeasures(fit), error = function(e) NULL)
+    fm <- tryCatch(lavaan::fitMeasures(fit, keep), error = function(e) NULL)
     if (is.null(fm)) return(stats::setNames(rep(NA_real_, length(keep)), keep))
     # Some estimators do not return every scaled index; keep the layout stable.
     out <- stats::setNames(rep(NA_real_, length(keep)), keep)
     nm  <- intersect(names(fm), keep)
     out[nm] <- as.numeric(fm[nm])
     if (!"chisq.scaled" %in% names(fm)) {
-      sc  <- grep("\\.scaled$", keep, value = TRUE)
-      std <- sub("\\.scaled$", "", sc)
-      ok  <- std %in% names(fm)
-      out[sc[ok]] <- as.numeric(fm[std[ok]])
+      std <- c("chisq", "df", "cfi", "tli", "rmsea")
+      fs  <- tryCatch(lavaan::fitMeasures(fit, std), error = function(e) NULL)
+      std <- intersect(std, names(fs))
+      out[paste0(std, ".scaled")] <- as.numeric(fs[std])
     }
     out
   })
