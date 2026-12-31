@@ -104,32 +104,32 @@ items <- paste0("EAF", 1:10)
 cross_validate_cfa(Data_Expectativas, items, n_splits = 3, seed = 1)
 #> Warning: lavaan->lav_model_vcov():  
 #>    The variance-covariance matrix of the estimated parameters (vcov) does not 
-#>    appear to be positive definite! The smallest eigenvalue (= -4.237740e-17) 
+#>    appear to be positive definite! The smallest eigenvalue (= -4.026381e-17) 
 #>    is smaller than zero. This may be a symptom that the model is not 
 #>    identified.
 #> Warning: lavaan->lav_model_vcov():  
 #>    The variance-covariance matrix of the estimated parameters (vcov) does not 
-#>    appear to be positive definite! The smallest eigenvalue (= -6.537599e-17) 
+#>    appear to be positive definite! The smallest eigenvalue (= -4.731599e-17) 
 #>    is smaller than zero. This may be a symptom that the model is not 
 #>    identified.
 #> Warning: lavaan->lav_model_vcov():  
 #>    The variance-covariance matrix of the estimated parameters (vcov) does not 
-#>    appear to be positive definite! The smallest eigenvalue (= -1.667402e-16) 
+#>    appear to be positive definite! The smallest eigenvalue (= -1.696938e-16) 
 #>    is smaller than zero. This may be a symptom that the model is not 
 #>    identified.
 #> Warning: lavaan->lav_model_vcov():  
 #>    The variance-covariance matrix of the estimated parameters (vcov) does not 
-#>    appear to be positive definite! The smallest eigenvalue (= -7.810396e-17) 
+#>    appear to be positive definite! The smallest eigenvalue (= -2.328684e-17) 
 #>    is smaller than zero. This may be a symptom that the model is not 
 #>    identified.
 #> Warning: lavaan->lav_model_vcov():  
 #>    The variance-covariance matrix of the estimated parameters (vcov) does not 
-#>    appear to be positive definite! The smallest eigenvalue (= -4.240811e-17) 
+#>    appear to be positive definite! The smallest eigenvalue (= -7.307424e-17) 
 #>    is smaller than zero. This may be a symptom that the model is not 
 #>    identified.
 #> Warning: lavaan->lav_model_vcov():  
 #>    The variance-covariance matrix of the estimated parameters (vcov) does not 
-#>    appear to be positive definite! The smallest eigenvalue (= -1.182679e-16) 
+#>    appear to be positive definite! The smallest eigenvalue (= -8.714160e-17) 
 #>    is smaller than zero. This may be a symptom that the model is not 
 #>    identified.
 #> Cross-validacion split-half de 10 items en 6 submuestras (n~50)
@@ -145,54 +145,56 @@ cross_validate_cfa(Data_Expectativas, items, derive_k = 6, n_splits = 3,
                    seed = 1)
 #> Warning: lavaan->lav_model_vcov():  
 #>    The variance-covariance matrix of the estimated parameters (vcov) does not 
-#>    appear to be positive definite! The smallest eigenvalue (= -4.237740e-17) 
+#>    appear to be positive definite! The smallest eigenvalue (= -4.026381e-17) 
 #>    is smaller than zero. This may be a symptom that the model is not 
 #>    identified.
 #> Warning: lavaan->lav_model_vcov():  
 #>    The variance-covariance matrix of the estimated parameters (vcov) does not 
-#>    appear to be positive definite! The smallest eigenvalue (= -1.201391e-17) 
+#>    appear to be positive definite! The smallest eigenvalue (= -1.991000e-17) 
 #>    is smaller than zero. This may be a symptom that the model is not 
 #>    identified.
 #> Warning: lavaan->lav_model_vcov():  
 #>    The variance-covariance matrix of the estimated parameters (vcov) does not 
-#>    appear to be positive definite! The smallest eigenvalue (= 6.435101e-17) 
+#>    appear to be positive definite! The smallest eigenvalue (= 4.159865e-17) 
 #>    is close to zero. This may be a symptom that the model is not identified.
 #> Warning: lavaan->lav_model_vcov():  
 #>    The variance-covariance matrix of the estimated parameters (vcov) does not 
-#>    appear to be positive definite! The smallest eigenvalue (= -1.667402e-16) 
+#>    appear to be positive definite! The smallest eigenvalue (= -1.696938e-16) 
 #>    is smaller than zero. This may be a symptom that the model is not 
 #>    identified.
 #> Warning: lavaan->lav_model_vcov():  
 #>    The variance-covariance matrix of the estimated parameters (vcov) does not 
-#>    appear to be positive definite! The smallest eigenvalue (= -1.070962e-16) 
+#>    appear to be positive definite! The smallest eigenvalue (= -1.566061e-16) 
 #>    is smaller than zero. This may be a symptom that the model is not 
 #>    identified.
 #> Warning: lavaan->lav_model_vcov():  
 #>    The variance-covariance matrix of the estimated parameters (vcov) does not 
-#>    appear to be positive definite! The smallest eigenvalue (= -1.105285e-16) 
+#>    appear to be positive definite! The smallest eigenvalue (= -1.219721e-16) 
 #>    is smaller than zero. This may be a symptom that the model is not 
 #>    identified.
 #> Warning: lavaan->lav_model_vcov():  
 #>    The variance-covariance matrix of the estimated parameters (vcov) does not 
-#>    appear to be positive definite! The smallest eigenvalue (= -4.674784e-17) 
+#>    appear to be positive definite! The smallest eigenvalue (= -4.734470e-17) 
 #>    is smaller than zero. This may be a symptom that the model is not 
 #>    identified.
 #> Warning: lavaan->lav_model_vcov():  
 #>    The variance-covariance matrix of the estimated parameters (vcov) does not 
-#>    appear to be positive definite! The smallest eigenvalue (= -4.240811e-17) 
+#>    appear to be positive definite! The smallest eigenvalue (= -7.307424e-17) 
 #>    is smaller than zero. This may be a symptom that the model is not 
 #>    identified.
 #> Warning: lavaan->lav_model_vcov():  
 #>    The variance-covariance matrix of the estimated parameters (vcov) does not 
-#>    appear to be positive definite! The smallest eigenvalue (= 5.406478e-18) 
-#>    is close to zero. This may be a symptom that the model is not identified.
+#>    appear to be positive definite! The smallest eigenvalue (= -3.219939e-17) 
+#>    is smaller than zero. This may be a symptom that the model is not 
+#>    identified.
 #> Warning: lavaan->lav_model_vcov():  
 #>    The variance-covariance matrix of the estimated parameters (vcov) does not 
-#>    appear to be positive definite! The smallest eigenvalue (= 4.126564e-18) 
-#>    is close to zero. This may be a symptom that the model is not identified.
+#>    appear to be positive definite! The smallest eigenvalue (= -3.016462e-18) 
+#>    is smaller than zero. This may be a symptom that the model is not 
+#>    identified.
 #> Warning: lavaan->lav_model_vcov():  
 #>    The variance-covariance matrix of the estimated parameters (vcov) does not 
-#>    appear to be positive definite! The smallest eigenvalue (= -1.717912e-17) 
+#>    appear to be positive definite! The smallest eigenvalue (= -6.585206e-18) 
 #>    is smaller than zero. This may be a symptom that the model is not 
 #>    identified.
 #> Estabilidad del procedimiento: derivar 6 items en calibracion y confirmar en validacion (3 derivaciones)
